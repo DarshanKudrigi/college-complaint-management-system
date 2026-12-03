@@ -296,6 +296,8 @@ The database includes these development/test administrator accounts:
 | Hostel | `hostel@college.edu` | `password123` |
 | Others | `others@college.edu` | `password123` |
 
+
+
 These are the requested development defaults. They are stored as bcrypt
 hashes, not plaintext passwords. Change or remove these accounts before
 exposing the application publicly.
